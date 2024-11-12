@@ -1,1 +1,0 @@
-COMP 3607 Object Oriented Programming II Project
