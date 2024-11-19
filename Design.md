@@ -166,3 +166,4 @@ public class ChatBotPlatformEvaluator extends EvaluatorTemplate {
 ***
 
 ## Class Diagram
+![Main](https://github.com/user-attachments/assets/20a88418-4d05-4d57-8fd6-6e1a3353a860)
