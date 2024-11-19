@@ -81,7 +81,6 @@ public class CompilationFacade {
         this.success = false;
     }
 
-    
     public Optional<Class<?>> compileAndLoadClass(String className) {
         // Compile Class
         // Load Class
@@ -91,4 +90,10 @@ public class CompilationFacade {
         return this.success;
     }
 }
+```
+
+
+***
+
+### Template Pattern:
 
