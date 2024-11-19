@@ -1,3 +1,6 @@
 ## Team Members 
 * Anees Wahid
-Zachry Ramkissoon
+* Zachry Ramkisson
+* Jaheem Edwards
+* Akash Nimchan
+* Saleem Wahid
