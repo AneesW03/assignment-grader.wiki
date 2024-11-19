@@ -96,4 +96,68 @@ public class CompilationFacade {
 ***
 
 ### Template Pattern:
+The template pattern was used because it allows for defining the general structure of an algorithm but allowing subclasses to redefine certain steps without changing the structure of the algorithm. This was particularly suitable because for all Java classes being evaluated, a specific structure was needed, which was to evaluate attributes, constructors and methods. Thus, this was the general structure created by the abstract template EvaluatorTemplate and individual subclasses modified the implementations for evaluating attributes, constructors and methods.
+```java
+public abstract class EvaluatorTemplate {
+    protected Class<?> clazz;
+    protected EvaluationResult result;
+    
+    // Default Algorithm for evaluating all Java files
+    public final EvaluationResult evaluate() {
+        result = new EvaluationResult();
+        result.setClassName(clazz.getSimpleName());
+        evaluateAttributes();
+        evaluateConstructors();
+        evaluateMethods();
+        return result;
+    }
 
+    public void setClass(Class<?> clazz) {
+        this.clazz = clazz;
+    }
+
+    protected void evaluateAttributes() {
+        // Do nothing
+    }
+
+    protected void evaluateConstructors() {
+        // Do nothing
+    }
+    
+    // Required to implement
+    protected abstract void evaluateMethods();
+}
+
+public class ChatBotEvaluator extends EvaluatorTemplate {
+    @Override
+    protected void evaluateAttributes() {
+        // Specific Implementation
+    }
+
+    @Override
+    protected void evaluateConstructors() {
+        // Specific Implementation
+    }
+ 
+    @Override
+    protected void evaluateMethods() {
+        // Specific Implementation
+    }
+}
+
+public class ChatBotPlatformEvaluator extends EvaluatorTemplate {
+    @Override 
+    protected void evaluateAttributes() {
+        // Specific Implementation
+    }
+
+    @Override
+    protected void evaluateConstructors() {
+        // Specific Implementation
+    }
+
+    @Override
+    protected void evaluateMethods() {
+        // Specific Implementation
+    }
+}
