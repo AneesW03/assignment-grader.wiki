@@ -38,6 +38,7 @@ public class ExtractorContext {
 
 ### Facade Pattern:
 The Facade pattern was used to provide a simplified interface for compiling and loading Java classes. These were implemented via a JavaFileCompiler class and a CustomClassLoader class. Since these operations were regularly performed together, a facade pattern provides a simplified interface for compiling and loading classes and allows the client to be decoupled from the implementations of the underlying classes.
+
 <img width="565" alt="image" src="https://github.com/user-attachments/assets/e7c7aedc-18c6-4055-86ca-871ca91f04b2">
 
 ```java
