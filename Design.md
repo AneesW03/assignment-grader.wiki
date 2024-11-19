@@ -1,6 +1,8 @@
 ## Design Patterns:
 ### Strategy Pattern:
 The Strategy pattern was selected as appropriate for designing the file extraction aspect of the project. This was chosen because this pattern will allow for different extraction algorithms to be used depending on file types. An interface ExtractorStrategy defines the default behavior, an extract method, that each concrete strategy will implement. Currently, only one concrete strategy ZipExtractorStrategy that contains a method to handle ZIP files is defined. A context class ExtractorContext allows for dynamically changing which concrete strategy is used at runtime and allows for using the specific extract method for that concrete class.
+<img width="475" alt="image" src="https://github.com/user-attachments/assets/518824f8-18be-47ae-9e5f-fcb4a99e2b55">
+
 
 ```java
 // Strategy Interface
@@ -36,6 +38,8 @@ public class ExtractorContext {
 
 ### Facade Pattern:
 The Facade pattern was used to provide a simplified interface for compiling and loading Java classes. These were implemented via a JavaFileCompiler class and a CustomClassLoader class. Since these operations were regularly performed together, a facade pattern provides a simplified interface for compiling and loading classes and allows the client to be decoupled from the implementations of the underlying classes.
+<img width="565" alt="image" src="https://github.com/user-attachments/assets/e7c7aedc-18c6-4055-86ca-871ca91f04b2">
+
 ```java
 // Subclass
 public class JavaFileCompiler {
@@ -97,6 +101,8 @@ public class CompilationFacade {
 
 ### Template Pattern:
 The template pattern was used because it allows for defining the general structure of an algorithm but allowing subclasses to redefine certain steps without changing the structure of the algorithm. This was particularly suitable because for all Java classes being evaluated, a specific structure was needed, which was to evaluate attributes, constructors and methods. Thus, this was the general structure created by the abstract template EvaluatorTemplate and individual subclasses modified the implementations for evaluating attributes, constructors and methods.
+<img width="786" alt="image" src="https://github.com/user-attachments/assets/9a787458-7e96-45dd-8877-b0a9ec032930">
+
 ```java
 public abstract class EvaluatorTemplate {
     protected Class<?> clazz;
