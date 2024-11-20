@@ -46,4 +46,18 @@ start .
 ```
 * Navigate inside student submission and open the PDF report.
 
+## Setup Requirements
+1. Java Development Kit 17 or newer
+2. Maven 3.8 or newer
+3. Apache PDFBox (installed via Maven during building)
+4. Specific Zip File Structure:
+```
+resources/assets
+  <studentID_A1>.zip
+  <studentID_A1>.zip
+```
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
+
+
+
  
