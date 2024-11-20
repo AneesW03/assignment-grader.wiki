@@ -57,7 +57,7 @@ resources/assets
   <studentID_A1>.zip
   <studentID_A1>.zip
 ```
-Each individual submission should be placed as a ZIP file under src/main/java/resources/assets and the ZIP files must not contain nested directories. Java files should be selected and compressed directly.
+Each individual submission should be placed as a ZIP file under src/main/resources/assets and the ZIP files must not contain nested directories. Java files should be selected and compressed directly.
 
 <img width="754" alt="image" src="https://github.com/user-attachments/assets/3d23806a-24aa-4a8a-a789-f6b90228782a">
 
