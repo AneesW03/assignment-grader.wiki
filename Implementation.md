@@ -1,53 +1,28 @@
 ## How to Run:
 ### 1. Clone the Repository
-* Open the terminal or command prompt and run:
+* Clone through Visual Studio Code's Source Control options or open the terminal or command prompt and run and open in Visual Studio Code or supported IDE:
 ```bash
 git clone https://github.com/AneesW03/assignment-grader.git
 ```
 
-### 2. Navigate to the local files
-* In the terminal or command prompt run:
-```bash
-cd assignment-grader
-```
+### 2. Build the Project
+* In Visual Studio Code open a new terminal and run `mvn package`
 
-### 3. Build the Project
-* In the terminal or command prompt run:
-```bash
-mvn package
-```
+### 3. Insert Submissions
+Navigate to the `src\main\resources\assets`. Right click and select "Reveal in File Explorer" and then add ZIP submissions.
 
-### 4. Insert Submissions
-* In the terminal or command prompt run:
-```bash
-cd src/main/resources/assets
-```
-```bash
-start .
-```
-* Drag ZIP submission into this opened directory.
+### 4. Run the Application
+Navigate to the directory `src\main\java\com\assignmentgrader\app`. Right click and select "Run Java" on the `Main.java` file
+<img width="472" alt="image" src="https://github.com/user-attachments/assets/7620d7da-9bfa-4538-8ffc-98eb9aff35b9">
 
-### 5. Run the Application
-* In the terminal or command prompt run:
-```bash
-cd ..\..\..\..
-```
-```bash
-mvn exec:java -Dexec.mainClass="com.assignmentgrader.app.Main"
-```
+### 5. View Generated Report
+* Navigate to the directory `target\unzipped` and open the directory that contains the PDF report. Right click and select "Reveal in File Explorer" on the PDF file and open with desired viewer.
+<img width="539" alt="image" src="https://github.com/user-attachments/assets/7ad9ca52-3680-475b-b8dc-a520ddba5aad">
 
-### 6. View Generated Report
-* In the terminal or command prompt run:
-```bash
-cd target/unzipped
-```
-```bash
-start .
-```
-* Navigate inside student submission and open the PDF report.
 
 ## Setup Requirements
 1. Java Development Kit 17 or newer
+2. Visual Studio Code IDE
 2. Maven 3.8 or newer
 3. Apache PDFBox (installed via Maven during building)
 4. Specific ZIP File Naming: "<studentID>+AnyString.zip" example: 816031212_A1.zip, 816031212Assignment1.zip
