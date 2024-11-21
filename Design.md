@@ -172,5 +172,40 @@ public class ChatBotPlatformEvaluator extends EvaluatorTemplate {
 
 ***
 
+## Conformance to SOLID Principles
+### Single Responsibility Principle
+Each class in the project demonstrates a single responsibility:
+* ExtractorStrategy defines a general format for file extraction.
+* ZipExtractorStrategy implements extraction logic for ZIP files.
+* ExtractorContext allows for the switching of extraction strategy at runtime.
+* EvaluatorTemplate provides a general structure for evaluating submissions.
+* Extending classes each modify the implementation of methods defined in the EvaluatorTemplate structure. (ChatBotEvaluator, ChatBotPlatformEvaluator)
+* JavaFileCompiler focuses only on the compilation of Java files.
+* CustomClassLoader implements logic for dynamically loading classes for evaluation.
+* CompilationFacade simplifies compiling and loading into a single interface.
+
+### Open/Closed Principle
+The design used in the system allows it to be open for extension but closed for modification:
+* Strategy Pattern used for file extraction allows for the implementation of support for new file types without modifying the existing classes.
+* Template Pattern used for evaluations allow for the creation of new evaluators that follow a specific modular format for future assignment specification changes.
+
+### Liskov Substitution Principle
+Subclasses can be substituted for their base classes without any unexpected behavior:
+* Specific implementations of the ExtractorStrategy, like the ZipExtractorStrategy works as expected in the context class ExtractorContext without any special handling.
+
+### Interface Segregation Principle
+The implementing and extending classes of any interfaces and abstract classes are not forced to implement any methods they don't use:
+* In the EvaluatorTemplate, evaluating attributes and constructors are optional because some classes may have none of these, but they must implement a method evaluator because classes are expected to have methods.
+* For the ExtractorStrategy interface, each implementation only implements a method for extracting a file, because at a very minimum they must do that.
+
+### Dependency Inversion Principle
+The system depends on abstractions rather than concrete implementations:
+* Setting the ExtractorContext relies on the ExtractorStrategy interface instead of its specific implementations like ZipExtractorStrategy
+
+Overall the project promotes flexibility in design allowing for creation of new functionality without modifying existing classes as well as modularity and maintainability.
+
+
+***
+
 ## Class Diagram
 ![Main](https://github.com/user-attachments/assets/20a88418-4d05-4d57-8fd6-6e1a3353a860)
