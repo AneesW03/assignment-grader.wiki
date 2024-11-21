@@ -4,7 +4,7 @@
 ```bash
 git clone https://github.com/AneesW03/assignment-grader.git
 ```
-![image](https://github.com/user-attachments/assets/c1556c6b-31fb-40d4-91ec-150a24ed2787)
+![image](https://github.com/user-attachments/assets/1698757b-b959-47b7-aefa-9c9982cc247c)
 
 
 ### 2. Build the Project
