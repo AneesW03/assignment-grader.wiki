@@ -4,6 +4,8 @@
 ```bash
 git clone https://github.com/AneesW03/assignment-grader.git
 ```
+![image](https://github.com/user-attachments/assets/c1556c6b-31fb-40d4-91ec-150a24ed2787)
+
 
 ### 2. Build the Project
 * In Visual Studio Code open a new terminal and run `mvn package`
