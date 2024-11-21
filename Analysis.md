@@ -25,5 +25,5 @@
 
 ***
 
-## Target Audience:
-This tool is designed for educators who need automated grading tools for Java programming assignment submissions from students.
+## Target Students:
+This tool is designed for educators who need automated grading tools for Java programming assignment submissions from Object Oriented 1 Programming at UWI St Augustine.
